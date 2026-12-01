@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Quiz | Dev Bhardwaj</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar"><div class="brand"><span class="brand-icon">Q</span> Quiz<span>Zone</span></div><span class="project">B.Tech · Project 04</span></header>
+  <main>
+    <section class="intro"><p class="eyebrow">LEARN • PRACTISE • IMPROVE</p><h1>Online Quiz Application</h1><p>Test your knowledge of web development, computers and cloud fundamentals.</p></section>
+    <section class="quiz-card" id="quiz" aria-label="Quiz">
+      <div class="quiz-top"><span id="question-number">Question 1 of 10</span><span id="answered-count">0 answered</span></div>
+      <div class="progress-track" role="progressbar" aria-label="Questions answered" aria-valuemin="0" aria-valuemax="10" aria-valuenow="0" id="progress-track"><div id="progress-bar"></div></div>
+      <p class="topic" id="topic"></p>
+      <h2 id="question"></h2>
+      <div id="options" class="options"></div>
+      <p id="feedback" class="feedback" aria-live="polite"></p>
+      <div class="controls"><button id="previous" class="secondary" type="button">← Previous</button><button id="next" class="primary" type="button">Next →</button></div>
+      <p class="helper">Choose one answer per question. Use Previous to revisit your answers.</p>
+    </section>
+    <section class="quiz-card result" id="result" hidden>
+      <p class="eyebrow">QUIZ COMPLETE</p><h2>Your result</h2>
+      <div class="score-circle"><strong id="score"></strong><span id="percentage"></span></div>
+      <p id="result-message"></p>
+      <div class="stats"><div><strong id="correct-count"></strong><span>Correct</span></div><div><strong id="incorrect-count"></strong><span>Incorrect</span></div><div><strong id="total-count"></strong><span>Total</span></div></div>
+      <button id="restart" class="primary" type="button">↻ Restart Quiz</button>
+    </section>
+    <footer><strong>Made by: Dev Bhardwaj</strong><span>Branch: Information Technology &nbsp; | &nbsp; Section: A</span><small>Web Designing with Cloud Foundations</small></footer>
+  </main>
+</body>
+</html>
